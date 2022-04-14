@@ -137,3 +137,9 @@ pre_load = segment_avg_load * source_acres
 
 lbs_reduced = pre_load * Decimal(load_pct_reduced)
 ```
+
+### Qualifying conditions
+
+- Eligible runoff reduction practices are: landscape restoration/reforestation; rooftop disconnection; sheetflow to filter/open space; all ESD practices in MD 2007; dry swale; expanded tree pits; grass channels; green roof; green streets; infiltration; rainwater harvesting; landscape restoration/reforestation.
+
+- Eligible stormwater treatment practices are: constructed wetlands; filtering practices; proprietary practices; wet ponds and wet swales.
