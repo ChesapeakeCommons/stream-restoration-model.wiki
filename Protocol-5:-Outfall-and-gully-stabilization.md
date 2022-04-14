@@ -10,9 +10,13 @@ Protocol 5 is designed to create a stable channel to dissipate energy that exten
 | `tn_lbs_reduced` | float | Annual reduction in pounds of total nitrogen. |
 | `tp_lbs_reduced` | float | Annual reduction in pounds of total phosphorus. |
 
+<br />
+
 ### Outputs
 
 The functional implementation of protocol 5 is a no-op that leaves the inputs unchanged.
+
+<br />
 
 ### Qualifying conditions
 
