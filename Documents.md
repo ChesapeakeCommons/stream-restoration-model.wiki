@@ -10,3 +10,5 @@ The Commons used the following resources to develop and document the model. Thes
 Restoration Projects in the Chesapeake Bay Watershed](https://chesapeakestormwater.net/wp-content/uploads/dlm_uploads/2021/10/Unified-Stream-Restoration-Guide_FINAL_9.17.21.pdf)
 
 - [CAST Phase 6 Source Data](https://cast.chesapeakebay.net/Home/SourceData)
+
+- [CAST Phase 6 Land River Segments](https://cast.chesapeakebay.net/Documentation/MapToolSpatialData)
