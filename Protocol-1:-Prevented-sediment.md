@@ -21,6 +21,8 @@ View [source code.](https://github.com/ChesapeakeCommons/stream-restoration-mode
 | `nitrogen_concentration` | float/integer | **Default:** 0. |
 | `phosphorus_concentration` | float/integer | **Default:** 0. |
 
+<br />
+
 ### Outputs
 
 | Name | Type | Description |
@@ -28,6 +30,8 @@ View [source code.](https://github.com/ChesapeakeCommons/stream-restoration-mode
 | `tss_lbs_reduced` | float | Annual reduction in pounds of total suspended solids (`tss`). If multiple banks are provided, this number will be the aggregate of all `tss` reductions. |
 | `tn_lbs_reduced` | float | Annual reduction in pounds of total nitrogen (`tn`). If multiple banks are provided, this number will be the aggregate of all `tn` reductions. |
 | `tp_lbs_reduced` | float | Annual reduction in pounds of total phosphorus (`tp`). If multiple banks are provided, this number will be the aggregate of all `tp` reductions. |
+
+<br />
 
 ### Formulas
 
@@ -57,6 +61,8 @@ tn_lbs_reduced = tn_lbs_reduced * 0.50
 
 tp_lbs_reduced = tp_lbs_reduced * 0.50
 ```
+
+<br />
 
 ### Qualifying conditions
 
