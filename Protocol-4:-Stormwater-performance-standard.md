@@ -4,26 +4,6 @@ Protocol 4 is for zero-order channels with intermittent flow and is credited as 
 
 View [source code](https://github.com/ChesapeakeCommons/stream-restoration-model/blob/master/app/modules/swp/utilities.py).
 
-### Calculation modes
-
-**Runoff reduction**
-
-Total post-development runoff volume that is reduced through canopy interception, soil amendments, evaporation, rainfall harvesting, engineered infiltration, extended filtration or evapo-transpiration. Stormwater practices that achieve at least a 25% reduction of the annual runoff volume are classified as providing runoff reduction, and therefore earn a higher net removal rate.
-
-BMPs to use with this module include landscape restoration/reforestation, riparian buffer restoration, rooftop disconnection (to amended soils, conservation area, or pervious area), sheetflow to filter/openspace, non-structural BMPs (chapter 5 of 2006 Pennsylvania Stormwater BMP manual), all ESD practices in MD 2007, bioretention/rain garden, dry channel regenerative stormwater conveyance, dry swale, expanded tree pits, grass channels (with soil amendments, aka bioswales), green roofs, green streets, infiltrations practices (infiltration basin, infiltration bed, infiltration trench, dry well, landscape infiltration), permeable pavement, and rainwater harvesting.
-
-Estimated reductions calculated using acres treated by the practice.
-
-**Stormwater treatment**
-
-Total post-development runoff volume that is reduced through a permanent pool, constructed wetlands or sand filters have less runoff reduction capability, and their removal rate is lower than runoff reduction.
-
-BMPs to use with this module include contructed wetlands, filtering practices (e.g. constructed filters, sand filters, stormwater filtering systems), proprietary practices (manufactured BMPs), wet ponds, and wet swales.
-
-Estimated reductions calculated using acres treated by the practice.
-
-<br />
-
 ### Inputs
 
 Protocol 4 requires multiple input steps to derive values for downstream calculations. The sequence is organized as follows.
@@ -143,6 +123,26 @@ pre_load = segment_avg_load * source_acres
 
 lbs_reduced = pre_load * Decimal(load_pct_reduced)
 ```
+
+<br />
+
+### Calculation modes
+
+**Runoff reduction**
+
+Total post-development runoff volume that is reduced through canopy interception, soil amendments, evaporation, rainfall harvesting, engineered infiltration, extended filtration or evapo-transpiration. Stormwater practices that achieve at least a 25% reduction of the annual runoff volume are classified as providing runoff reduction, and therefore earn a higher net removal rate.
+
+BMPs to use with this module include landscape restoration/reforestation, riparian buffer restoration, rooftop disconnection (to amended soils, conservation area, or pervious area), sheetflow to filter/openspace, non-structural BMPs (chapter 5 of 2006 Pennsylvania Stormwater BMP manual), all ESD practices in MD 2007, bioretention/rain garden, dry channel regenerative stormwater conveyance, dry swale, expanded tree pits, grass channels (with soil amendments, aka bioswales), green roofs, green streets, infiltrations practices (infiltration basin, infiltration bed, infiltration trench, dry well, landscape infiltration), permeable pavement, and rainwater harvesting.
+
+Estimated reductions calculated using acres treated by the practice.
+
+**Stormwater treatment**
+
+Total post-development runoff volume that is reduced through a permanent pool, constructed wetlands or sand filters have less runoff reduction capability, and their removal rate is lower than runoff reduction.
+
+BMPs to use with this module include contructed wetlands, filtering practices (e.g. constructed filters, sand filters, stormwater filtering systems), proprietary practices (manufactured BMPs), wet ponds, and wet swales.
+
+Estimated reductions calculated using acres treated by the practice.
 
 <br />
 
