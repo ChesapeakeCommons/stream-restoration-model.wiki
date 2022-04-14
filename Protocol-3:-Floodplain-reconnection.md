@@ -168,6 +168,8 @@ tp_lbs_reduced = sum(tp)
 tss_lbs_reduced = sum(tss)
 ```
 
+<br />
+
 ### Qualifying conditions
 
 - Project extended hyporheic zone and floodplain treatment zone boundaries must be assessed with hydrologic and hydraulic models to demonstrate whether it increases water surface elevations or has adverse downstream flooding impacts.
