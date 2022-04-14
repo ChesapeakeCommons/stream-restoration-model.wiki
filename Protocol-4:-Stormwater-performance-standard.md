@@ -44,13 +44,13 @@ Pass values to model.
 
 | Name | Type | Description |
 | :--- | :--- | :--- |
-| `input_groups` | float/integer | Array of objects containing parameters for each load source. |
+| `input_groups` | float/integer | Array of objects containing parameters for each load source (see below). |
 
 **Input group**
 
 | Name | Type | Description |
 | :--- | :--- | :--- |
-| `mode` | string | Calculation mode key. Accepts `rr` or `st`. (See [definitions](https://github.com/ChesapeakeCommons/stream-restoration-model/edit/master/README.md#calculation-modes).) |
+| `mode` | string | Calculation mode key. Accepts `rr` or `st`. (See [definitions](https://github.com/ChesapeakeCommons/stream-restoration-model/wiki/Protocol-4:-Stormwater-performance-standard#calculation-modes).) |
 | `source_key` | string | Normalized load source reference. Example: `ms4_tree_canopy_over_impervious` |
 | `source_acres` | array | Array of land river segment identifiers. Example: `['H24023PU2_4720_4750']` |
 | `footprint_area` | array | Array of available load sources. |
