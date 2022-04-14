@@ -8,8 +8,8 @@ The model contains separate modules for each of the five protocols. The followin
 
 ## Modules
 
-* [Protocol 1: Prevented sediment](#protocol-1-prevented-sediment)
-* [Protocol 2: Hyporheic exchange](#protocol-2-hyporheic-exchange)
-* [Protocol 3: Floodplain reconnection](#protocol-3-floodplain-reconnection)
-* [Protocol 4: Stormwater performance standard](#protocol-4-stormwater-performance-standard)
-* [Protocol 5: Outfall and gully stabilization](#protocol-5-outfall-and-gully-stabilization)
+* [Protocol 1: Prevented sediment](https://github.com/ChesapeakeCommons/stream-restoration-model/wiki/Protocol-1:-Prevented-sediment)
+* [Protocol 2: Hyporheic exchange](https://github.com/ChesapeakeCommons/stream-restoration-model/wiki/Protocol-2:-Hyporheic-exchange)
+* [Protocol 3: Floodplain reconnection](https://github.com/ChesapeakeCommons/stream-restoration-model/wiki/Protocol-3:-Floodplain-reconnection)
+* [Protocol 4: Stormwater performance standard](https://github.com/ChesapeakeCommons/stream-restoration-model/wiki/Protocol-4:-Stormwater-performance-standard)
+* [Protocol 5: Outfall and gully stabilization](https://github.com/ChesapeakeCommons/stream-restoration-model/wiki/Protocol-5:-Outfall-and-gully-stabilization)
