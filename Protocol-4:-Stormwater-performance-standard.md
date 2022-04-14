@@ -22,6 +22,8 @@ BMPs to use with this module include contructed wetlands, filtering practices (e
 
 Estimated reductions calculated using acres treated by the practice.
 
+<br />
+
 ### Inputs
 
 Protocol 4 requires multiple input steps to derive values for downstream calculations. The sequence is organized as follows.
@@ -57,6 +59,8 @@ Pass values to model.
 | `impervious_acres` | float/integer | Array of objects containing values for each load source. |
 | `ponding_depth` | float/integer | Array of objects containing values for each load source. |
 
+<br />
+
 ### Outputs
 
 | Name | Type | Description |
@@ -64,6 +68,8 @@ Pass values to model.
 | `tss_lbs_reduced` | float | Annual reduction in pounds of total suspended solids (`tss`). If multiple load source input groups are provided, this number will be the aggregate of all `tss` reductions. |
 | `tn_lbs_reduced` | float | Annual reduction in pounds of total nitrogen (`tn`). If multiple load source input groups are provided, this number will be the aggregate of all `tn` reductions. |
 | `tp_lbs_reduced` | float | Annual reduction in pounds of total phosphorus (`tp`). If multiple load source input groups are provided, this number will be the aggregate of all `tp` reductions. |
+
+<br />
 
 ### Formulas
 
@@ -137,6 +143,8 @@ pre_load = segment_avg_load * source_acres
 
 lbs_reduced = pre_load * Decimal(load_pct_reduced)
 ```
+
+<br />
 
 ### Qualifying conditions
 
