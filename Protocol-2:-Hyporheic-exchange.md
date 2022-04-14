@@ -24,6 +24,7 @@ View [source code.](https://github.com/ChesapeakeCommons/stream-restoration-mode
 
 "Base rate" is the mean areal floodplain denitrification rate (lbs/sq foot/yr), as recommended by Group 4.
 
+<br />
 
 ### Inputs
 
@@ -35,11 +36,15 @@ View [source code.](https://github.com/ChesapeakeCommons/stream-restoration-mode
 | `fhf` | float/integer | Floodplain height factor. |
 | `acrf` | float/integer | Aquifer conductivity reduction factor. |
 
+<br />
+
 ### Outputs
 
 | Name | Type | Description |
 | :--- | :--- | :--- |
 | `tn_lbs_reduced` | float | Annual reduction in pounds of total nitrogen. |
+
+<br />
 
 ### Formulas
 
@@ -62,6 +67,8 @@ total_channel_tn = brf * fhf * acrf * channel_tn
 
 tn_lbs_reduced = total_floodplain_tn + total_channel_tn
 ```
+
+<br />
 
 ### Qualifying conditions
 
