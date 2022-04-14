@@ -1,10 +1,10 @@
 The Commons used the following resources to develop and document the model. These are subject to change.
 
-Spreadsheets and implementation specifications
+**Spreadsheets and implementation specifications**
 
 - [Advanced RR and ST (December 2021)](https://docs.google.com/spreadsheets/d/1xzR_oCxOwIbAAAFk1ZMg5kIZZrbXL9Ue/edit#gid=1329454208)
 
-Official references
+**Official references**
 
 - [A Unified Guide for Crediting Stream and Floodplain
 Restoration Projects in the Chesapeake Bay Watershed](https://chesapeakestormwater.net/wp-content/uploads/dlm_uploads/2021/10/Unified-Stream-Restoration-Guide_FINAL_9.17.21.pdf)
