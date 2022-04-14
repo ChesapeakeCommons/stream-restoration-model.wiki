@@ -4,7 +4,7 @@ See complete [2020 Protocol 2 Guidance](https://chesapeakestormwater.net/wp-cont
 
 View [source code.](https://github.com/ChesapeakeCommons/stream-restoration-model/blob/master/app/modules/denitrification/utilities.py)
 
-## Site-specific reduction factors
+### Site-specific reduction factors
 
 **Site specific discount factors for adjusting the denitrification rate (Parola et al, 2019)**
 
