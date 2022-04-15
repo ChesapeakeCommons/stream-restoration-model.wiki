@@ -18,7 +18,7 @@ The functional implementation of protocol 5 is a no-op that leaves the inputs un
 
 <br />
 
-### Qualifying conditions
+### Appendix A: Qualifying conditions
 
 - The channel or gully slope below the source must exhibit predictive indicators for severe erosion or hill-slope failure and must be observed to be actively enlarging or degrading.
 
