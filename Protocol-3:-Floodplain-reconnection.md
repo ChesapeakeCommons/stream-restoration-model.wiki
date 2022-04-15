@@ -197,3 +197,71 @@ tss_lbs_reduced = sum(tss)
 - Project has defined EHZ boundaries across channels/floodplain.
 
 - Legacy sediment removal is the primary floodplain restoration technique.
+
+<br />
+
+### Floodplain Wetland Removal Rates in Prior CBP Expert Panel Reports
+
+<table>
+    <thead>
+        <tr>
+            <th rowspan="2">Wetland BMP Category</th>
+            <th colspan="3">Pollutant Removal Rate (compared to pre-restoration)</th>
+        </tr>
+        <tr>
+            <th>Total N</th>
+            <th>Total P</th>
+            <th>TSS</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>NTW Restoration</td>
+            <td>42%</td>
+            <td>40%</td>
+            <td>31%</td>
+        </tr>
+        <tr>
+            <td>NTW Creation</td>
+            <td>30%</td>
+            <td>33%</td>
+            <td>27%</td>
+        </tr>
+        <tr>
+            <td>NTW Rehabilitation</td>
+            <td>16%</td>
+            <td>22%</td>
+            <td>19%</td>
+        </tr>
+    </tbody>
+</table>
+
+<br />
+
+### Definitions of Wetland Restoration Categories from NTW EP (2020)
+
+**Restoration**
+
+Manipulate physical, and biologic characteristics of a site with the goal
+of returning natural/historic functions to a former wetland:
+
+- No wetland currently exists or has been extensively degraded
+- Hydric soils are present
+- “prior converted”
+
+**Creation**
+
+Manipulate site characteristics to develop a new wetland that did not
+previously exist at the site:
+
+- No wetland currently exists
+- Hydric soils are not present
+- Functional gain due to new wetland features
+
+**Rehabilitation**
+
+Manipulate site characteristics with the goal of repairing
+natural/historic functions to a degraded wetland:
+
+- Wetland present
+- Wetland condition or function is degraded
