@@ -153,3 +153,25 @@ Estimated reductions calculated using acres treated by the practice.
 - Eligible runoff reduction practices are: landscape restoration/reforestation; rooftop disconnection; sheetflow to filter/open space; all ESD practices in MD 2007; dry swale; expanded tree pits; grass channels; green roof; green streets; infiltration; rainwater harvesting; landscape restoration/reforestation.
 
 - Eligible stormwater treatment practices are: constructed wetlands; filtering practices; proprietary practices; wet ponds and wet swales.
+
+<br />
+
+### Appendix A: Developed Load Sources
+
+| Name | Key | Definition |
+| :-- | :-- | :-- |
+| CSS Buildings and Other | css_buildings_and_other | Buildings, driveways, sidewalks, parking lots, runways, some private roads, railroads and rail right-of-ways, and barren lands within industrial, transitional (early stages of construction), and warehousing in combined sewer service areas. |
+| CSS Roads | css_roads | Paved and unpaved roads and bridges on land in combined sewer service areas. |
+| CSS Tree Canopy over Impervious | css_tree_canopy_over_impervious | Trees over roads and non-road impervious surfaces in combined sewer service areas. |
+| CSS Tree Canopy over Turf Grass | css_tree_canopy_over_turf_grass | Trees within 30’-80’ of non-road impervious surfaces where the understory is assumed to be turf grass or otherwise altered through compaction, removal of surface organic material, and/or fertilization within CSS areas.
+| CSS Turf Grass | css_turf_grass | Herbaceous and barren lands that have been altered through compaction, removal of organic material, and/or fertilization. These include all herbaceous and barren lands within road right-of-ways and residential, commercial, recreational, and other turf-dominated land uses (e.g., cemeteries, shopping centers) and a portion of herbaceous and barren lands within federal facilities, parks, institutional campuses, and large developed parcels. They are located within combined sewer service areas.
+| MS4 Buildings and Other | ms4_buildings_and_other | Buildings, driveways, sidewalks, parking lots, runways, some private roads, railroads and rail right-of-ways, and barren lands within industrial, transitional (early stages of construction), and warehousing within MS4 areas.
+| MS4 Roads | ms4_roads | Paved and unpaved roads and bridges on land within MS4 areas.
+| MS4 Tree Canopy over Impervious | ms4_tree_canopy_over_impervious | Trees over roads and non-road impervious surfaces within MS4 areas.
+| MS4 Tree Canopy over Turf Grass | ms4_tree_canopy_over_turf_grass | Trees within 30’-80’ of non-road impervious surfaces where the understory is assumed to be turf grass or otherwise altered through compaction, removal of surface organic material, and/or fertilization within MS4 areas.
+| MS4 Turf Grass | ms4_turf_grass | Herbaceous and barren lands that have been altered through compaction, removal of organic material, and/or fertilization. These include all herbaceous and barren lands within road right-of-ways and residential, commercial, recreational, and other turf-dominated land uses (e.g., cemeteries, shopping centers) and a portion of herbaceous and barren lands within federal facilities, parks, institutional campuses, and large developed parcels. They are located within MS4 areas.
+| Non-Regulated Buildings and Other | non_regulated_buildings_and_other | Buildings, driveways, sidewalks, parking lots, runways, some private roads, railroads and rail right-of-ways, and barren lands within industrial, transitional (early stages of construction), and warehousing outside MS4 and CSS areas.
+| Non-Regulated Roads | non_regulated_roads | Paved and unpaved roads and bridges on land outside MS4 and CSS areas.
+| Non-Regulated Tree Canopy over Impervious | non_regulated_tree_canopy_over_impervious | Trees over roads and non-road impervious surfaces outside MS4 and CSS areas.
+| Non-Regulated Tree Canopy over Turf Grass | non_regulated_tree_canopy_over_turf_grass | Trees within 30’-80’ of non-road impervious surfaces where the understory is assumed to be turf grass or otherwise altered through compaction, removal of surface organic material, and/or fertilization outside MS4 and CSS areas.
+| Non-Regulated Turf Grass | non_regulated_turf_grass | Herbaceous and barren lands that have been altered through compaction, removal of organic material, and/or fertilization. These include all herbaceous and barren lands within road right-of-ways and residential, commercial, recreational, and other turf-dominated land uses (e.g., cemeteries, shopping centers) and a portion of herbaceous and barren lands within federal facilities, parks, institutional campuses, and large developed parcels. They are located outside of MS4 and CSS areas.
