@@ -34,9 +34,9 @@ Pass values to model.
 | :--- | :--- | :--- |
 | `mode` | string | Calculation mode key. Accepts `rr` or `st`. (See [definitions](https://github.com/ChesapeakeCommons/stream-restoration-model/wiki/Protocol-4:-Stormwater-performance-standard#calculation-modes).) |
 | `source_key` | string | Normalized load source reference. Example: `ms4_tree_canopy_over_impervious` |
-| `source_acres` | array | Array of land river segment identifiers. Example: `['H24023PU2_4720_4750']` |
-| `footprint_area` | array | Array of available load sources. |
-| `impervious_acres` | float/integer | Array of objects containing values for each load source. |
+| `source_acres` | float/integer | Acres of load source treated. |
+| `footprint_area` | float/integer | Area of practice footprint measured in acres. |
+| `impervious_acres` | float/integer | Acres of impervious surface in the practice drainage area. |
 | `ponding_depth` | float/integer | Depth at which stormwater can pond on the practice site before running off. Measured in feet (ft).<sup id="r1">[1](#f1)</sup> |
 
 <sup id="f1">1</sup> Ponding depth (ft) = surface volume storage (ft) + (filter media layer depth (ft) * porosity). [↵](#r1)
