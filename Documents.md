@@ -4,6 +4,8 @@ The Commons used the following resources to develop and document the model. Thes
 
 - [Advanced RR and ST (December 2021)](https://docs.google.com/spreadsheets/d/1xzR_oCxOwIbAAAFk1ZMg5kIZZrbXL9Ue/edit#gid=1329454208)
 
+- [Stream Restoration Calculator Requirements-Revised](https://docs.google.com/spreadsheets/d/1dPBOnAwdLJozSo8eHohg5F3qavLqxGvo/edit#gid=1583879610)
+
 **Official references**
 
 - [A Unified Guide for Crediting Stream and Floodplain
