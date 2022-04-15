@@ -23,9 +23,9 @@ Calculate treatable flow credit.
 
 | Name | Type | Description |
 | :--- | :--- | :--- |
-| `existing_percent_flow_treated` | float | Annual reduction in pounds of total suspended solids (`tss`). |
-| `proposed_percent_flow_treated` | float | Annual reduction in pounds of total nitrogen (`tn`). |
-| `treatable_flow_credit` | float | Annual reduction in pounds of total phosphorus (`tp`). |
+| `existing_percent_flow_treated` | float | Annual reduction in pounds of total suspended solids. |
+| `proposed_percent_flow_treated` | float | Annual reduction in pounds of total nitrogen. |
+| `treatable_flow_credit` | float | Annual reduction in pounds of total phosphorus. |
 
 **Formulas**
 
@@ -66,12 +66,12 @@ Calculations depend on `treatable_flow_credit` and [load rates for each land riv
 
 | Name | Type | Description |
 | :--- | :--- | :--- |
-| `tn_load` | float | Annual reduction in pounds of total suspended solids (`tss`). |
-| `tp_load` | float | Annual reduction in pounds of total nitrogen (`tn`). |
-| `tss_load` | float | Annual reduction in pounds of total phosphorus (`tp`). |
-| `tn_treatable_load` | float | Annual reduction in pounds of total suspended solids (`tss`). |
-| `tp_treatable_load` | float | Annual reduction in pounds of total nitrogen (`tn`). |
-| `tss_treatable_load` | float | Annual reduction in pounds of total phosphorus (`tp`). |
+| `tn_load` | float | Annual reduction in pounds of total suspended solids. |
+| `tp_load` | float | Annual reduction in pounds of total nitrogen. |
+| `tss_load` | float | Annual reduction in pounds of total phosphorus. |
+| `tn_treatable_load` | float | Annual reduction in pounds of total suspended solids. |
+| `tp_treatable_load` | float | Annual reduction in pounds of total nitrogen. |
+| `tss_treatable_load` | float | Annual reduction in pounds of total phosphorus. |
 
 **Formulas**
 
@@ -104,9 +104,11 @@ Calculations depend on `tn_treatable_load`, `tp_treatable_load`, and `tss_treata
 | `tn_treatable_load` | float | Annual reduction in pounds of total suspended solids. |
 | `tp_treatable_load` | float | Annual reduction in pounds of total nitrogen. |
 | `tss_treatable_load` | float | Annual reduction in pounds of total phosphorus. |
-| `wetland_restoration` | float | Annual reduction in pounds of total suspended solids. |
-| `wetland_creation` | float | Annual reduction in pounds of total nitrogen. |
-| `wetland_rehab` | float | Annual reduction in pounds of total phosphorus. |
+| `wetland_restoration` | float | Percent of practice applied to wetland restoration category<sup>[1](#f1)</sup>. |
+| `wetland_creation` | float | Percent of practice applied to wetland creation category<sup>[1](#f1)</sup>. |
+| `wetland_rehab` | float | Percent of practice applied to wetland rehabilitation category<sup>[1](#f1)</sup>. |
+
+<sup id="f1">1</sup> A percent of area implemented must be entered for at least one of the wetland practice categories. Credit is based on the flow volume in the total Floodplain Trapping Zone (FTZ). Allowed values are 0 to 100 and the sum of all values cannot exceed 100. Enter 0 for those wetland practices that do not apply.
 
 **Outputs**
 
