@@ -156,7 +156,7 @@ Estimated reductions calculated using acres treated by the practice.
 
 <br />
 
-### Appendix C: Developed Load Sources
+### Appendix C: Developed load sources
 
 | Name | Key | Definition |
 | :-- | :-- | :-- |
