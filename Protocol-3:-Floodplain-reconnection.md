@@ -172,7 +172,7 @@ tss_lbs_reduced = sum(tss)
 
 <br />
 
-### Qualifying conditions
+### Appendix A: Qualifying conditions
 
 - Project extended hyporheic zone and floodplain treatment zone boundaries must be assessed with hydrologic and hydraulic models to demonstrate whether it increases water surface elevations or has adverse downstream flooding impacts.
 
@@ -200,7 +200,7 @@ tss_lbs_reduced = sum(tss)
 
 <br />
 
-### Floodplain Wetland Removal Rates in Prior CBP Expert Panel Reports
+### Appendix B: Floodplain Wetland Removal Rates in Prior CBP Expert Panel Reports
 
 <table>
     <thead>
@@ -238,7 +238,7 @@ tss_lbs_reduced = sum(tss)
 
 <br />
 
-### Definitions of Wetland Restoration Categories from NTW EP (2020)
+### Appendix C: Definitions of Wetland Restoration Categories from NTW EP (2020)
 
 **Restoration**
 
