@@ -64,7 +64,7 @@ tp_lbs_reduced = tp_lbs_reduced * 0.50
 
 <br />
 
-### Qualifying conditions
+### Appendix A: Qualifying conditions
 
 - The stream reach must be greater than 100 feet in length and be still actively enlarging or degrading in response to upstream development or adjustment to previous disturbances in the watershed (e.g., a road crossing and failing dams). Most projects will be located on first- to third-order streams, but if larger fourth and fifth order streams are found to contribute significant and uncontrolled amounts of sediment and nutrients to downstream waters, consideration for this BMP would be appropriate, recognizing that multiple and/or larger scale projects may be needed or warranted to achieve desired watershed treatment goals.
 
