@@ -128,7 +128,7 @@ lbs_reduced = pre_load * Decimal(load_pct_reduced)
 
 <br />
 
-### Calculation modes
+### Appendix A: Calculation modes
 
 **Runoff reduction**
 
@@ -148,7 +148,7 @@ Estimated reductions calculated using acres treated by the practice.
 
 <br />
 
-### Qualifying conditions
+### Appendix B: Qualifying conditions
 
 - Eligible runoff reduction practices are: landscape restoration/reforestation; rooftop disconnection; sheetflow to filter/open space; all ESD practices in MD 2007; dry swale; expanded tree pits; grass channels; green roof; green streets; infiltration; rainwater harvesting; landscape restoration/reforestation.
 
@@ -156,7 +156,7 @@ Estimated reductions calculated using acres treated by the practice.
 
 <br />
 
-### Appendix A: Developed Load Sources
+### Appendix C: Developed Load Sources
 
 | Name | Key | Definition |
 | :-- | :-- | :-- |
