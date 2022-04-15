@@ -14,18 +14,18 @@ Calculate treatable flow credit.
 
 | Name | Type | Description |
 | :--- | :--- | :--- |
-| `existing_treated_discharge` | float/integer | The number of objects to be returned. Limit can range between 1 and 100. |
-| `proposed_treated_discharge` | float/integer | The result set page to be returned. |
-| `existing_total_discharge` | float/integer | Baseflow reduction factor. |
-| `proposed_total_discharge` | float/integer | Floodplain height factor. |
+| `existing_treated_discharge` | float/integer | _Need definition._ |
+| `proposed_treated_discharge` | float/integer | _Need definition._ |
+| `existing_total_discharge` | float/integer | _Need definition._ |
+| `proposed_total_discharge` | float/integer | _Need definition._ |
 
 **Outputs**
 
 | Name | Type | Description |
 | :--- | :--- | :--- |
-| `existing_percent_flow_treated` | float | Annual reduction in pounds of total suspended solids. |
-| `proposed_percent_flow_treated` | float | Annual reduction in pounds of total nitrogen. |
-| `treatable_flow_credit` | float | Annual reduction in pounds of total phosphorus. |
+| `existing_percent_flow_treated` | float | _Need definition._ |
+| `proposed_percent_flow_treated` | float | _Need definition._ |
+| `treatable_flow_credit` | float | _Need definition._ |
 
 **Formulas**
 
@@ -60,18 +60,18 @@ Calculations depend on `treatable_flow_credit` and [load rates for each land riv
 | :--- | :--- | :--- |
 | `segments` | array | Array of land river segment identifiers. Example: `['H24023PU2_4720_4750']` |
 | `upstream_miles` | float/integer | Stream length upstream of project measured in miles. |
-| `treatable_flow_credit` | float/integer | Baseflow reduction factor. |
+| `treatable_flow_credit` | float/integer | _Need definition._ |
 
 **Outputs**
 
 | Name | Type | Description |
 | :--- | :--- | :--- |
-| `tn_load` | float | Annual reduction in pounds of total suspended solids. |
-| `tp_load` | float | Annual reduction in pounds of total nitrogen. |
-| `tss_load` | float | Annual reduction in pounds of total phosphorus. |
-| `tn_treatable_load` | float | Annual reduction in pounds of total suspended solids. |
-| `tp_treatable_load` | float | Annual reduction in pounds of total nitrogen. |
-| `tss_treatable_load` | float | Annual reduction in pounds of total phosphorus. |
+| `tn_load` | float | _Need definition._ |
+| `tp_load` | float | _Need definition._ |
+| `tss_load` | float | _Need definition._ |
+| `tn_treatable_load` | float | _Need definition._ |
+| `tp_treatable_load` | float | _Need definition._ |
+| `tss_treatable_load` | float | _Need definition._ |
 
 **Formulas**
 
@@ -101,9 +101,9 @@ Calculations depend on `tn_treatable_load`, `tp_treatable_load`, and `tss_treata
 
 | Name | Type | Description |
 | :--- | :--- | :--- |
-| `tn_treatable_load` | float | Annual reduction in pounds of total suspended solids. |
-| `tp_treatable_load` | float | Annual reduction in pounds of total nitrogen. |
-| `tss_treatable_load` | float | Annual reduction in pounds of total phosphorus. |
+| `tn_treatable_load` | float | _Need definition._ |
+| `tp_treatable_load` | float | _Need definition._ |
+| `tss_treatable_load` | float | _Need definition._ |
 | `wetland_restoration` | float | Percent of practice applied to wetland restoration category<sup>[1](#f1)</sup>. |
 | `wetland_creation` | float | Percent of practice applied to wetland creation category<sup>[1](#f1)</sup>. |
 | `wetland_rehab` | float | Percent of practice applied to wetland rehabilitation category<sup>[1](#f1)</sup>. |
