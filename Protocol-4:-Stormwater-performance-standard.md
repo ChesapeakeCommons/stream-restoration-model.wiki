@@ -37,7 +37,9 @@ Pass values to model.
 | `source_acres` | array | Array of land river segment identifiers. Example: `['H24023PU2_4720_4750']` |
 | `footprint_area` | array | Array of available load sources. |
 | `impervious_acres` | float/integer | Array of objects containing values for each load source. |
-| `ponding_depth` | float/integer | Array of objects containing values for each load source. |
+| `ponding_depth` | float/integer | Depth at which stormwater can pond on the practice site before running off. Measured in feet (ft).<sup id="r1">[1](#f1)</sup> |
+
+<sup id="f1">1</sup> Ponding depth (ft) = surface volume storage (ft) + (filter media layer depth (ft) * porosity). [↵](#r1)
 
 <br />
 
