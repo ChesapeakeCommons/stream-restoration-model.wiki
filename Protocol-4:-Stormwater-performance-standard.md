@@ -14,7 +14,7 @@ Retrieve the land river segment(s) that intersect the practice footprint.
 
 **Step 2**
 
-Retrieve list of eligible load source(s) for the selected land river segment(s). This module draws from an [abbreviated set](https://github.com/ChesapeakeCommons/stream-restoration-model/wiki/Protocol-4:-Stormwater-performance-standard#appendix-a-developed-load-sources) of developed load sources. Note that the set does not include "CSS Construction" or "Regulated Construction".
+Retrieve list of eligible load source(s) for the selected land river segment(s). This module draws from an [abbreviated set](https://github.com/ChesapeakeCommons/stream-restoration-model/wiki/Protocol-4:-Stormwater-performance-standard#appendix-c-developed-load-sources) of developed load sources. Note that the set does not include "CSS Construction" or "Regulated Construction".
 
 | Name | Type | Description |
 | :--- | :--- | :--- |
@@ -32,7 +32,7 @@ Pass values to model.
 
 | Name | Type | Description |
 | :--- | :--- | :--- |
-| `mode` | string | Calculation mode key. Accepts `rr` or `st`. (See [definitions](https://github.com/ChesapeakeCommons/stream-restoration-model/wiki/Protocol-4:-Stormwater-performance-standard#calculation-modes).) |
+| `mode` | string | Calculation mode key. Accepts `rr` or `st`. (See [definitions](https://github.com/ChesapeakeCommons/stream-restoration-model/wiki/Protocol-4:-Stormwater-performance-standard#appendix-a-calculation-modes).) |
 | `source_key` | string | Normalized load source reference. Example: `ms4_tree_canopy_over_impervious` |
 | `source_acres` | float/integer | Acres of load source treated. |
 | `footprint_area` | float/integer | Area of practice footprint measured in acres. |
