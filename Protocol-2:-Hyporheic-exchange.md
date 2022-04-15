@@ -10,9 +10,9 @@ View [source code.](https://github.com/ChesapeakeCommons/stream-restoration-mode
 | :--- | :--- | :--- |
 | `floodplain_sq_ft` | float/integer | Area of the restored floodplain measured in square feet (ft<sup>2</sup>). |
 | `channel_sq_ft` | float/integer | Area of the restored channel measured in square feet (ft<sup>2</sup>). |
-| `brf` | float/integer | Baseflow reduction factor. |
-| `fhf` | float/integer | Floodplain height factor. |
-| `acrf` | float/integer | Aquifer conductivity reduction factor. |
+| `brf` | float/integer | Baseflow reduction factor. (See [Appendix A: Site-specific reduction factors](https://github.com/ChesapeakeCommons/stream-restoration-model/wiki/Protocol-2:-Hyporheic-exchange#appendix-a-site-specific-reduction-factors).) |
+| `fhf` | float/integer | Floodplain height factor. (See [Appendix A: Site-specific reduction factors](https://github.com/ChesapeakeCommons/stream-restoration-model/wiki/Protocol-2:-Hyporheic-exchange#appendix-a-site-specific-reduction-factors).) |
+| `acrf` | float/integer | Aquifer conductivity reduction factor. (See [Appendix A: Site-specific reduction factors](https://github.com/ChesapeakeCommons/stream-restoration-model/wiki/Protocol-2:-Hyporheic-exchange#appendix-a-site-specific-reduction-factors).) |
 
 <br />
 
