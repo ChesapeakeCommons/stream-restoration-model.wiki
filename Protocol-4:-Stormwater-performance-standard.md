@@ -14,7 +14,7 @@ Retrieve the land river segment(s) that intersect the practice footprint.
 
 **Step 2**
 
-Retrieve list of eligible load source(s) for the selected land river segment(s).
+Retrieve list of eligible load source(s) for the selected land river segment(s). This module draws from an [abbreviated set](https://github.com/ChesapeakeCommons/stream-restoration-model/wiki/Protocol-4:-Stormwater-performance-standard#appendix-a-developed-load-sources) of developed load sources. Note that the set does not include "CSS Construction" or "Regulated Construction".
 
 | Name | Type | Description |
 | :--- | :--- | :--- |
