@@ -101,12 +101,12 @@ Calculations depend on `tn_treatable_load`, `tp_treatable_load`, and `tss_treata
 
 | Name | Type | Description |
 | :--- | :--- | :--- |
-| `tn_treatable_load` | float | Annual reduction in pounds of total suspended solids (`tss`). |
-| `tp_treatable_load` | float | Annual reduction in pounds of total nitrogen (`tn`). |
-| `tss_treatable_load` | float | Annual reduction in pounds of total phosphorus (`tp`). |
-| `wetland_restoration` | float | Annual reduction in pounds of total suspended solids (`tss`). |
-| `wetland_creation` | float | Annual reduction in pounds of total nitrogen (`tn`). |
-| `wetland_rehab` | float | Annual reduction in pounds of total phosphorus (`tp`). |
+| `tn_treatable_load` | float | Annual reduction in pounds of total suspended solids. |
+| `tp_treatable_load` | float | Annual reduction in pounds of total nitrogen. |
+| `tss_treatable_load` | float | Annual reduction in pounds of total phosphorus. |
+| `wetland_restoration` | float | Annual reduction in pounds of total suspended solids. |
+| `wetland_creation` | float | Annual reduction in pounds of total nitrogen. |
+| `wetland_rehab` | float | Annual reduction in pounds of total phosphorus. |
 
 **Outputs**
 
