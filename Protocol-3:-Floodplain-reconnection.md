@@ -120,7 +120,7 @@ Calculations depend on `tn_treatable_load`, `tp_treatable_load`, and `tss_treata
 
 **Formulas**
 
-See [design example](https://chesapeakestormwater.net/wp-content/uploads/dlm_uploads/2021/07/P3-Design-Example.pdf).
+See [design example on page 33](https://d18lev1ok5leia.cloudfront.net/chesapeakebay/documents/FINAL_Approved_Group_4_Memo_10.27.20.pdf).
 
 ```python
 # Wetland pollutant removal efficiencies.
