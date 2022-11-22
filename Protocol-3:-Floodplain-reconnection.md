@@ -29,7 +29,7 @@ Calculate treatable flow credit.
 
 **Formulas**
 
-See [design example](https://chesapeakestormwater.net/wp-content/uploads/dlm_uploads/2021/07/P3-Design-Example.pdf).
+See [design example on page 33](https://d18lev1ok5leia.cloudfront.net/chesapeakebay/documents/FINAL_Approved_Group_4_Memo_10.27.20.pdf).
 
 ```python
 existing_percent_flow_treated = (
@@ -75,7 +75,7 @@ Calculations depend on `treatable_flow_credit` and [load rates for each land riv
 
 **Formulas**
 
-See [design example](https://chesapeakestormwater.net/wp-content/uploads/dlm_uploads/2021/07/P3-Design-Example.pdf).
+See [design example on page 33](https://d18lev1ok5leia.cloudfront.net/chesapeakebay/documents/FINAL_Approved_Group_4_Memo_10.27.20.pdf).
 
 ```python
 tn_load = (sum(nitrogen_loads) / float(len(n_loads))) * upstream_miles
