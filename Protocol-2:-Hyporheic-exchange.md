@@ -1,6 +1,6 @@
 Protocol 2 provides credit for projects that include design features to promote denitrification during base flow.
 
-See complete [2020 Protocol 2 Guidance](https://chesapeakestormwater.net/wp-content/uploads/2022/07/10032-3.pdf).
+See complete [2020 Consensus Recommendations to Improve Protocols 2 and 3 for Defining Stream Restoration Pollutant Removal Credits](https://chesapeakestormwater.net/wp-content/uploads/2022/07/10032-3.pdf).
 
 View [source code.](https://github.com/ChesapeakeCommons/stream-restoration-model/blob/master/app/modules/denitrification/utilities.py)
 
