@@ -9,7 +9,7 @@ The Commons used the following resources to develop and document the model. Thes
 **Official references**
 
 - [A Unified Guide for Crediting Stream and Floodplain
-Restoration Projects in the Chesapeake Bay Watershed](https://chesapeakestormwater.net/wp-content/uploads/dlm_uploads/2021/10/Unified-Stream-Restoration-Guide_FINAL_9.17.21.pdf)
+Restoration Projects in the Chesapeake Bay Watershed](https://chesapeakestormwater.net/wp-content/uploads/2021/10/Unified-Document_Clean_8.22.22_updated-links-1.pdf)
 
 - [CAST Phase 6 Source Data](https://cast.chesapeakebay.net/Home/SourceData)
 
