@@ -35,7 +35,7 @@ View [source code.](https://github.com/ChesapeakeCommons/stream-restoration-mode
 
 ### Formulas
 
-See [design example](https://chesapeakestormwater.net/wp-content/uploads/dlm_uploads/2021/07/Design-Example-for-Protocol-1-recent.pdf).
+See [design example](https://chesapeakestormwater.net/wp-content/uploads/2022/07/9928-1.pdf).
 
 ```python
 # Calculate sediment load.
