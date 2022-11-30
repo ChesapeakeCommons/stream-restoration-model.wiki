@@ -55,7 +55,7 @@ Pass values to model.
 
 ### Formulas
 
-See [design example](https://chesapeakestormwater.net/wp-content/uploads/dlm_uploads/2021/07/Design-Example-for-Protocol-4.pdf).
+See [design example](https://chesapeakestormwater.net/wp-content/uploads/2022/07/11492-3.pdf).
 
 ```python
 # Function mapping
