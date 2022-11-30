@@ -26,7 +26,7 @@ View [source code.](https://github.com/ChesapeakeCommons/stream-restoration-mode
 
 ### Formulas
 
-See [design example](https://chesapeakestormwater.net/wp-content/uploads/2022/07/10032-3.pdf).
+See [design example](https://chesapeakestormwater.net/wp-content/uploads/2022/07/11467-3.pdf).
 
 ```python
 # Apply denitrification rate.
