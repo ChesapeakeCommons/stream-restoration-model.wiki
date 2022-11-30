@@ -2,7 +2,7 @@
 
 Protocol 5 is designed to create a stable channel to dissipate energy that extends from the storm drain outfall to the perennial stream network. The new channel is re-constructed to achieve an equilibrium state where future sediment loss is minimized or eliminated altogether. These projects may only be applied within the headwater transition zone and active headcut areas (Group 2, 2019).
 
-See complete [2019 Protocol 5 guidance](https://chesapeakestormwater.net/wp-content/uploads/2022/07/9714-1.pdf).
+See complete [2019 Protocol 5 guidance](https://chesapeakestormwater.net/wp-content/uploads/2022/07/9714-1.pdf) and [design example](https://chesapeakestormwater.net/wp-content/uploads/2022/07/11496-3.pdf).
 
 ### Inputs
 
